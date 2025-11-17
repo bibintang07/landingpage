@@ -80,7 +80,7 @@ h2 {
 
 /* HERO SECTION */
 .hero-section {
-    background: url('jepang.jpeg') no-repeat center center/cover;
+    background: url('ciremai.jpg') no-repeat center center/cover;
     /* Ganti
 dengan gambar travel agensi Anda */
     height: 100vh;
@@ -258,6 +258,7 @@ dengan gambar travel agensi Anda */
         width: 90%;
         max-width: 400px;
     }
+
 
 
 }
